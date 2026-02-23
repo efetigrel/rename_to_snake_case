@@ -1,4 +1,4 @@
-# 📁 Dosya ve Klasör İsim Düzenleyici (Snake Case)
+# 📁 Dosya ve Klasör İsim Düzenleyici (snake_case)
 
 Bu uygulama, dağınık dosya ve klasör isimlerini saniyeler içinde düzenli hale getirir. Özellikle arşivleme, web geliştirme veya genel dosya düzeni için idealdir.
 
